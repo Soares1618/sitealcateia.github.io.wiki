@@ -9,7 +9,7 @@ h1
 	{
 	color: blue;
 	font-size: 30pt;
-	font-family: arial;
+	font-family: wingdings;
 	text-shadow: 10px 10px 5px black;
 
 	}
