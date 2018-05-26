@@ -2,12 +2,11 @@
 
 <html>
 <head>
-<title> kk eae mundo </title>
+<title> Atletica Alcateia </title>
 <style>
-
 h1 
 	{
-	color: blue;
+	color: blue; <!--Formatação do texto do corpo(provisório)-->
 	font-size: 30pt;
 	font-family: arial;
 	text-shadow: 10px 10px 5px black;
